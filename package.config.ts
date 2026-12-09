@@ -5,7 +5,8 @@ export default defineConfig({
   tsconfig: 'tsconfig.dist.json',
 
   // Disable strict API extraction (TSDoc tag validation)
-  extract: {
-    enabled: false,
-  },
+  tsdoc: false,
+
+  // Leave package.json#sideEffects as it is instead of writing it after each build
+  sideEffects: false,
 })
